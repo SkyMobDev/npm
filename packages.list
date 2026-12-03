@@ -16,16 +16,19 @@
 # its version's tarball on the pool release directly, so it keeps installing
 # while that file stays on the release.
 
+@skymobdev/cad-mock 0.1.82 2026-12-03T17:43:59Z
 @skymobdev/cad-mock 0.1.76 2026-12-02T15:45:58Z
 @skymobdev/cad-mock 0.1.75 2026-11-29T15:32:32Z
 @skymobdev/cad-mock 0.1.74 2026-11-27T23:12:17Z
 @skymobdev/cad-mock 0.1.73 2026-11-27T19:48:46Z
+@skymobdev/sdk 0.2.13 2026-12-03T17:43:59Z
 @skymobdev/sdk 0.2.6 2026-12-02T15:45:58Z
 @skymobdev/sdk 0.2.4 2026-12-01T00:34:13Z
 @skymobdev/sdk 0.2.3 2026-11-30T18:02:28Z
 @skymobdev/sdk 0.2.2 2026-11-29T15:32:32Z
 @skymobdev/sdk 0.2.1 2026-11-27T23:12:17Z
 @skymobdev/sdk 0.2.0 2026-11-27T19:48:46Z
+@skymobdev/standard-catalog-types 0.1.12 2026-12-03T17:43:59Z
 @skymobdev/standard-catalog-types 0.1.7 2026-12-02T15:45:58Z
 @skymobdev/standard-catalog-types 0.1.5 2026-12-01T00:34:13Z
 @skymobdev/standard-catalog-types 0.1.4 2026-11-30T18:02:28Z
